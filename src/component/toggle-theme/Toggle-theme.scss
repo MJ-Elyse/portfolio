@@ -1,0 +1,34 @@
+@use "../../style/variable" as *;
+
+.toggle-container {
+  .toggle-content {
+    position: relative;
+
+    .toggle {
+      height: 2rem;
+      width: 3.3rem;
+      border-radius: 1rem;
+      background-color: var(--border-focus);
+      margin-right: 0.5rem;
+      @include flex-center;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .icon-wrapper {
+      position: absolute;
+      top: .3rem;
+      left: .2rem;
+      @include flex-center;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .moon {
+      transform: translateX(1.6rem);
+    }
+
+    .icon {
+      color: var(--secondary-text-color);
+    }
+  }
+}

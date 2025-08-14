@@ -1,0 +1,5 @@
+@use "./style/variable" as *;
+
+.app-container {
+    background-color: var(--background-color);
+}

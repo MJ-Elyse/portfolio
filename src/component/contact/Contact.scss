@@ -1,0 +1,12 @@
+@use "../../style/variable" as * ;
+
+.contact {
+    @include flex-center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+
+    a {
+        text-decoration: none;
+        color: var(--primary-text-color);
+    }
+}

@@ -1,0 +1,47 @@
+//color-theme
+:root {
+    --background-color: #FAFEFD;
+    --component-color: #CCF3EA;
+    --border-separator: #83CDC1;
+    --border-focus: #53B9AB;
+    --solid-background-button: #12A594;
+    --secondary-text-color: #008573;
+    --primary-text-color: #0D3D38;
+}
+  
+[data-theme="dark"] {
+    --background-color: #0D1514;
+    --component-color: #023B37;
+    --border-separator: #145750;
+    --border-focus: #207E73;
+    --solid-background-button: #12A594;
+    --secondary-text-color: #0BD8B6;
+    --primary-text-color: #e6fcf6;
+}
+
+//mixin
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin titlespan {
+    text-align: center;
+    position: relative;
+    width: fit-content;
+    font-weight: bold;
+
+    &::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        left: 0;
+        top: 2rem;
+        background-color: var(--border-separator);
+    }
+}
+
+//margin
+$margin: 2rem;
